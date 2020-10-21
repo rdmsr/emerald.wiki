@@ -11,6 +11,7 @@ This is **not** for beginner programmers, you will interact with complicated low
 <br />
 This is **not** a copy-paste guide.
 <br />
+I am not a professional, this guide is most likely based on multiple sources
 ## Prerequisites 
 - A cross-compiler (x86_elf-gcc in this guide)
 - Programming experience
