@@ -1,6 +1,7 @@
 # Welcome to the How to build an OS wiki!
 In this guide you will find everything you need to know to get started making a kernel in C
-Hey! I'm gonna be making a wiki for multiple reasons:
+<br>
+I'm gonna be making a wiki for multiple reasons:
 <br />
 1.It will be a guide for beginners
 <br />
@@ -13,7 +14,7 @@ This is **not** a copy-paste guide.
 <br />
 I am not a professional, this guide is most likely based on multiple sources
 ## Prerequisites 
-- A cross-compiler (x86_elf-gcc in this guide)
+- A cross-compiler (x86_64-elf-gcc in this guide)
 - Programming experience
 - A PC emulator (in this guide it'll be QEMU)
 ## Resources
